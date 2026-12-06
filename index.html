@@ -1,17 +1,15 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>My Portfolio</title>
+  <title>My Digital Portfolio</title>
 
   <!-- Poppins Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -20,100 +18,198 @@
       --matcha: #a987c9;
       --ink: #39294b;
       --border: #59416e;
+      --shadow: rgba(57, 41, 75, 0.15);
     }
 
     * {
-      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Poppins', sans-serif;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
+      font-family: 'Poppins', sans-serif;
       background: var(--bg);
       color: var(--ink);
-      padding: 2rem 1rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 2.5rem;
+      padding: 30px 16px;
     }
 
-    /* Profile Section */
-    .profile {
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    /* HEADER */
+    header {
       background: var(--card);
-      border: 3px solid var(--border);
-      box-shadow: 6px 6px 0 var(--matcha);
-      border-radius: 16px;
-      padding: 3rem;
-      max-width: 700px;
-      width: 100%;
+      border: 2px solid var(--border);
+      border-radius: 25px;
+      padding: 45px 25px;
+      text-align: center;
+      box-shadow: 0 8px 20px var(--shadow);
+      margin-bottom: 30px;
     }
 
-    .profile h1 {
-      font-size: clamp(1.8rem, 5vw, 3rem);
-      margin-bottom: 0.5rem;
+    .tag {
+      display: inline-block;
+      background: var(--matcha);
+      color: white;
+      padding: 7px 18px;
+      border-radius: 30px;
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-size: clamp(25px, 5vw, 43px);
+      font-weight: 800;
+      letter-spacing: 1px;
+      line-height: 1.3;
+    }
+
+    header p {
+      margin-top: 12px;
+      font-size: 15px;
+    }
+
+    /* INTRODUCTION */
+    .intro {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 25px;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .intro h2 {
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+
+    .intro p {
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    /* SECTION HEADING */
+    .section-heading {
+      text-align: center;
+      margin: 35px 0 20px;
+    }
+
+    .section-heading h2 {
+      font-size: 25px;
       font-weight: 700;
     }
 
-    .profile p {
-      line-height: 1.6;
-      font-size: clamp(1rem, 3vw, 1.8rem);
+    .section-heading p {
+      font-size: 13px;
+      margin-top: 5px;
     }
 
-    /* Description Section */
-    .description {
+    /* PORTFOLIO GRID */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    /* ACTIVITY CARDS */
+    .activity-card {
       background: var(--card);
-      border: 3px solid var(--border);
-      box-shadow: 6px 6px 0 var(--matcha);
-      border-radius: 16px;
-      padding: 2rem;
-      max-width: 700px;
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: 0 6px 15px var(--shadow);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      overflow: hidden;
+    }
+
+    .activity-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 22px var(--shadow);
+    }
+
+    .number {
+      display: inline-block;
+      background: var(--matcha);
+      color: white;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 11px;
+      margin-bottom: 10px;
+    }
+
+    .activity-card h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+
+    .activity-card p {
+      font-size: 12px;
+      line-height: 1.7;
+      margin-bottom: 15px;
+    }
+
+    .image-frame {
       width: 100%;
+      border: 2px solid var(--matcha);
+      border-radius: 13px;
+      overflow: hidden;
+      background: #eee5f6;
     }
 
-    .description h1 {
-      font-size: clamp(1.5rem, 4vw, 2rem);
-      margin-bottom: 0.5rem;
-      font-weight: 600;
-    }
-
-    .description p {
-      line-height: 1.6;
-      font-size: clamp(1rem, 3vw, 1.4rem);
-    }
-
-    /* Image Frame */
-    .photo-frame {
-      background: var(--card);
-      border: 3px solid var(--border);
-      box-shadow: 6px 6px 0 var(--matcha);
-      padding: 10px;
-      border-radius: 12px;
-      width: fit-content;
-      max-width: min(600px, 100%);
-    }
-
-    .photo-frame img {
+    .image-frame img {
       display: block;
       width: 100%;
       height: auto;
-      border-radius: 6px;
+      object-fit: contain;
     }
 
-    /* Responsive Design */
-    @media (max-width: 600px) {
+    /* FOOTER */
+    footer {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      text-align: center;
+      padding: 25px;
+      margin-top: 35px;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    footer strong {
+      color: var(--border);
+    }
+
+    /* MOBILE RESPONSIVENESS */
+    @media (max-width: 650px) {
       body {
-        padding: 1.5rem 1rem;
-        gap: 2rem;
+        padding: 18px 12px;
       }
 
-      .profile {
-        padding: 2rem;
+      header {
+        padding: 35px 15px;
       }
 
-      .description {
-        padding: 1.5rem;
+      .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+      }
+
+      .activity-card {
+        padding: 15px;
+      }
+
+      .section-heading h2 {
+        font-size: 22px;
       }
     }
   </style>
@@ -121,110 +217,142 @@
 
 <body>
 
-  <!-- PROFILE SECTION -->
-  <div class="profile">
-    <h1>MA. ANGELICA V. BAUTISTA</h1>
-    <p>Hello and welcome to my digital portfolio!</p>
-  </div>
+  <div class="container">
 
-  <!-- 1. DIAGNOSTIC EXAM -->
-  <div class="description">
-    <h1>1. Diagnostic Exam</h1>
-    <p>I almost lost this paper but thankfully I found it heh.</p>
-  </div>
+    <!-- HEADER -->
+    <header>
+      <span class="tag">MY DIGITAL PORTFOLIO</span>
+      <h1>MA. ANGELICA V. BAUTISTA</h1>
+      <p>Hello and welcome to my digital portfolio!</p>
+    </header>
 
-  <div class="photo-frame">
-    <img src="Diagnostic exam.jpg" alt="Diagnostic Exam">
-  </div>
+    <!-- INTRODUCTION -->
+    <section class="intro">
+      <h2>About My Portfolio</h2>
+      <p>
+        This portfolio contains my activities, outputs, and learning
+        experiences throughout our programming lessons. Each activity
+        represents the knowledge and skills I have developed along the way.
+      </p>
+    </section>
 
-  <!-- 2. HERO CHARACTER PROFILE -->
-  <div class="description">
-    <h1>2. Hero Character Profile</h1>
-    <p>Saving the world is easy. But finishing this activity? That's the real challenge :p.</p>
-  </div>
+    <!-- PORTFOLIO ACTIVITIES -->
+    <div class="section-heading">
+      <h2>My Activities & Outputs</h2>
+      <p>A collection of my programming journey</p>
+    </div>
 
-  <div class="photo-frame">
-    <img src="Hero Character Profile.jpg" alt="Hero Character Profile">
-  </div>
+    <main class="portfolio-grid">
 
-  <!-- 3. INCREMENT AND DECREMENT -->
-  <div class="description">
-    <h1>3. Increment & Decrement</h1>
-    <p>My activities and outputs about increment and decrement operators.</p>
-  </div>
+      <!-- 1. DIAGNOSTIC EXAM -->
+      <section class="activity-card">
+        <span class="number">ACTIVITY 01</span>
+        <h3>Diagnostic Exam</h3>
+        <p>I almost lost this paper but thankfully I found it heh.</p>
+        <div class="image-frame">
+          <img src="Diagnostic%20exam.jpg" alt="Diagnostic Exam">
+        </div>
+      </section>
 
-  <div class="photo-frame">
-    <img src="Increment & Decrement.jpg" alt="Increment and Decrement">
-  </div>
+      <!-- 2. HERO CHARACTER PROFILE -->
+      <section class="activity-card">
+        <span class="number">ACTIVITY 02</span>
+        <h3>Hero Character Profile</h3>
+        <p>Saving the world is easy. But finishing this activity? That's the real challenge :p.</p>
+        <div class="image-frame">
+          <img src="Hero%20Character%20Profile.jpg" alt="Hero Character Profile">
+        </div>
+      </section>
 
-  <!-- 4. ARITHMETIC OPERATORS AND COMPARISON -->
-  <div class="description">
-    <h1>4. Arithmetic Operators & Comparison</h1>
-    <p>My activities and outputs about arithmetic and comparison operators.</p>
-  </div>
+      <!-- 3. INCREMENT & DECREMENT -->
+      <section class="activity-card">
+        <span class="number">ACTIVITY 03</span>
+        <h3>Increment &amp; Decrement</h3>
+        <p>My activities and outputs about increment and decrement operators.</p>
+        <div class="image-frame">
+          <img src="Increment%20%26%20Decrement.png" alt="Increment and Decrement">
+        </div>
+      </section>
 
-  <div class="photo-frame">
-    <img src="Arithmetic Operators & Comparison.jpg" alt="Arithmetic Operators and Comparison">
-  </div>
+      <!-- 4. ARITHMETIC OPERATORS & COMPARISON -->
+      <section class="activity-card">
+        <span class="number">ACTIVITY 04</span>
+        <h3>Arithmetic Operators &amp; Comparison</h3>
+        <p>My activities and outputs about arithmetic and comparison operators.</p>
+        <div class="image-frame">
+          <img src="Arithmetic%20Operators%20%26%20Comparison.png" alt="Arithmetic Operators and Comparison">
+        </div>
+      </section>
 
-  <!-- 5. LOGICAL AND ASSIGNMENT OPERATORS -->
-  <div class="description">
-    <h1>5. Logical & Assignment Operators</h1>
-    <p>My activities and outputs about logical and assignment operators.</p>
-  </div>
+      <!-- 5. LOGICAL & ASSIGNMENT OPERATORS -->
+      <section class="activity-card">
+        <span class="number">ACTIVITY 05</span>
+        <h3>Logical &amp; Assignment Operators</h3>
+        <p>My activities and outputs about logical and assignment operators.</p>
+        <div class="image-frame">
+          <img src="Logical%20%26%20assignment%20Operators.png" alt="Logical and Assignment Operators">
+        </div>
+      </section>
 
-  <div class="photo-frame">
-    <img src="Logical & assignment Operators.jpg" alt="Logical and Assignment Operators">
-  </div>
+      <!-- 6. DATA STRUCTURES -->
+      <section class="activity-card">
+        <span class="number">ACTIVITY 06</span>
+        <h3>Data Structures</h3>
+        <p>My activities and outputs about data structures.</p>
+        <div class="image-frame">
+          <img src="Data%20structures.jpg" alt="Data Structures">
+        </div>
+      </section>
 
-  <!-- 6. DATA STRUCTURES -->
-  <div class="description">
-    <h1>6. Data Structures</h1>
-    <p>My activities and outputs about data structures.</p>
-  </div>
+      <!-- 7. MATH TOOLS -->
+      <section class="activity-card">
+        <span class="number">ACTIVITY 07</span>
+        <h3>Math Tools</h3>
+        <p>My activities and outputs about mathematical tools.</p>
+        <div class="image-frame">
+          <img src="Math%20tools.jpg" alt="Math Tools">
+        </div>
+      </section>
 
-  <div class="photo-frame">
-    <img src="Data structures.jpg" alt="Data Structures">
-  </div>
+      <!-- 8. CONDITIONAL STATEMENTS -->
+      <section class="activity-card">
+        <span class="number">ACTIVITY 08</span>
+        <h3>IF ELSE, ELSE IF, NESTED IF</h3>
+        <p>My activities and outputs about conditional statements.</p>
+        <div class="image-frame">
+          <img src="IF%20ELSE,%20ELSE%20IF,%20NESTED%20IF....jpg" alt="IF ELSE, ELSE IF, NESTED IF">
+        </div>
+      </section>
 
-  <!-- 7. MATH TOOLS -->
-  <div class="description">
-    <h1>7. Math Tools</h1>
-    <p>My activities and outputs about mathematical tools.</p>
-  </div>
+      <!-- 9. SCENARIOS -->
+      <section class="activity-card">
+        <span class="number">ACTIVITY 09</span>
+        <h3>Scenarios</h3>
+        <p>My scenario-based activities and programming applications.</p>
+        <div class="image-frame">
+          <img src="Scenarios.jpg" alt="Scenarios">
+        </div>
+      </section>
 
-  <div class="photo-frame">
-    <img src="Math tools.jpg" alt="Math Tools">
-  </div>
+      <!-- 10. ADDITIONAL ACTIVITIES -->
+      <section class="activity-card">
+        <span class="number">ACTIVITY 10</span>
+        <h3>Additional Activities</h3>
+        <p>More of my activities, outputs, and learning experiences.</p>
+        <div class="image-frame">
+          <img src="Im%20not%20sure%20of%20the%20title.jpg" alt="Additional Activities">
+        </div>
+      </section>
 
-  <!-- 8. IF ELSE, ELSE IF, NESTED IF -->
-  <div class="description">
-    <h1>8. IF ELSE, ELSE IF, NESTED IF</h1>
-    <p>My activities and outputs about conditional statements.</p>
-  </div>
+    </main>
 
-  <div class="photo-frame">
-    <img src="IF ELSE, ELSE IF, NESTED IF....jpg" alt="Conditional Statements">
-  </div>
+    <!-- FOOTER -->
+    <footer>
+      <strong>MA. ANGELICA V. BAUTISTA</strong>
+      <p>My Digital Portfolio | Programming</p>
+      <p>Thank you for visiting my portfolio!</p>
+    </footer>
 
-  <!-- 9. SCENARIOS -->
-  <div class="description">
-    <h1>9. Scenarios</h1>
-    <p>My scenario-based activities and programming applications.</p>
-  </div>
-
-  <div class="photo-frame">
-    <img src="Scenarios.jpg" alt="Scenarios">
-  </div>
-
-  <!-- 10. ADDITIONAL ACTIVITIES -->
-  <div class="description">
-    <h1>10. Additional Activities</h1>
-    <p>More of my activities, outputs, and learning experiences.</p>
-  </div>
-
-  <div class="photo-frame">
-    <img src="Im not sure of the title.jpg" alt="Additional Activities">
   </div>
 
 </body>

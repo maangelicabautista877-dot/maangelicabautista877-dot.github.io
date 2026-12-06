@@ -1,385 +1,231 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-
   <meta charset="UTF-8" />
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>My Portfolio</title>
 
   <!-- Poppins Font -->
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
-
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
-
     :root {
-
       --bg: #e9ddf5;
-
       --card: #faf7ff;
-
       --matcha: #a987c9;
-
       --ink: #39294b;
-
       --border: #59416e;
-
     }
 
     * {
-
       box-sizing: border-box;
-
       margin: 0;
-
       padding: 0;
-
       font-family: 'Poppins', sans-serif;
-
     }
 
     body {
-
       background: var(--bg);
-
       color: var(--ink);
-
       padding: 2rem 1rem;
-
       display: flex;
-
       flex-direction: column;
-
       align-items: center;
-
       gap: 2.5rem;
-
     }
 
     /* Profile Section */
-
     .profile {
-
       background: var(--card);
-
       border: 3px solid var(--border);
-
       box-shadow: 6px 6px 0 var(--matcha);
-
       border-radius: 16px;
-
       padding: 3rem;
-
       max-width: 700px;
-
       width: 100%;
-
     }
 
     .profile h1 {
-
       font-size: clamp(1.8rem, 5vw, 3rem);
-
       margin-bottom: 0.5rem;
-
       font-weight: 700;
-
     }
 
     .profile p {
-
       line-height: 1.6;
-
       font-size: clamp(1rem, 3vw, 1.8rem);
-
     }
 
     /* Description Section */
-
     .description {
-
       background: var(--card);
-
       border: 3px solid var(--border);
-
       box-shadow: 6px 6px 0 var(--matcha);
-
       border-radius: 16px;
-
       padding: 2rem;
-
       max-width: 700px;
-
       width: 100%;
-
     }
 
     .description h1 {
-
       font-size: clamp(1.5rem, 4vw, 2rem);
-
       margin-bottom: 0.5rem;
-
       font-weight: 600;
-
     }
 
     .description p {
-
       line-height: 1.6;
-
       font-size: clamp(1rem, 3vw, 1.4rem);
-
     }
 
     /* Image Frame */
-
     .photo-frame {
-
       background: var(--card);
-
       border: 3px solid var(--border);
-
       box-shadow: 6px 6px 0 var(--matcha);
-
       padding: 10px;
-
       border-radius: 12px;
-
       width: fit-content;
-
       max-width: min(600px, 100%);
-
     }
 
     .photo-frame img {
-
       display: block;
-
       width: 100%;
-
       height: auto;
-
       border-radius: 6px;
-
     }
 
     /* Responsive Design */
-
     @media (max-width: 600px) {
-
       body {
-
         padding: 1.5rem 1rem;
-
         gap: 2rem;
-
       }
 
       .profile {
-
         padding: 2rem;
-
       }
 
       .description {
-
         padding: 1.5rem;
-
       }
-
     }
-
   </style>
-
 </head>
 
 <body>
 
   <!-- PROFILE SECTION -->
-
   <div class="profile">
-
     <h1>MA. ANGELICA V. BAUTISTA</h1>
-
     <p>Hello and welcome to my digital portfolio!</p>
-
   </div>
 
   <!-- 1. DIAGNOSTIC EXAM -->
-
   <div class="description">
-
     <h1>1. Diagnostic Exam</h1>
-
     <p>I almost lost this paper but thankfully I found it heh.</p>
-
   </div>
 
   <div class="photo-frame">
-
-    <img src="ct1.jpeg" alt="Diagnostic Exam">
-
+    <img src="Diagnostic exam.jpeg" alt="Diagnostic Exam">
   </div>
 
   <!-- 2. HERO CHARACTER PROFILE -->
-
   <div class="description">
-
     <h1>2. Hero Character Profile</h1>
-
     <p>Saving the world is easy. But finishing this activity? That's the real challenge :p.</p>
-
   </div>
 
   <div class="photo-frame">
-
-    <img src="ct2_1.jpeg" alt="Hero Character Profile 1">
-
-  </div>
-
-  <div class="photo-frame">
-
-    <img src="ct2_2.jpeg" alt="Hero Character Profile 2">
-
+    <img src="Hero Character Profile.jpeg" alt="Hero Character Profile">
   </div>
 
   <!-- 3. INCREMENT AND DECREMENT -->
-
   <div class="description">
-
     <h1>3. Increment & Decrement</h1>
-
     <p>My activities and outputs about increment and decrement operators.</p>
-
   </div>
 
   <div class="photo-frame">
-
-    <img src="activity3.jpeg" alt="Increment and Decrement">
-
+    <img src="Increment & Decrement.jpeg" alt="Increment and Decrement">
   </div>
 
   <!-- 4. ARITHMETIC OPERATORS AND COMPARISON -->
-
   <div class="description">
-
     <h1>4. Arithmetic Operators & Comparison</h1>
-
     <p>My activities and outputs about arithmetic and comparison operators.</p>
-
   </div>
 
   <div class="photo-frame">
-
-    <img src="activity4.jpeg" alt="Arithmetic Operators and Comparison">
-
+    <img src="Arithmetic Operators & Comparison.jpeg" alt="Arithmetic Operators and Comparison">
   </div>
 
   <!-- 5. LOGICAL AND ASSIGNMENT OPERATORS -->
-
   <div class="description">
-
     <h1>5. Logical & Assignment Operators</h1>
-
     <p>My activities and outputs about logical and assignment operators.</p>
-
   </div>
 
   <div class="photo-frame">
-
-    <img src="activity5.jpeg" alt="Logical and Assignment Operators">
-
+    <img src="Logical & assignment Operators.jpeg" alt="Logical and Assignment Operators">
   </div>
 
   <!-- 6. DATA STRUCTURES -->
-
   <div class="description">
-
     <h1>6. Data Structures</h1>
-
     <p>My activities and outputs about data structures.</p>
-
   </div>
 
   <div class="photo-frame">
-
-    <img src="activity6.jpeg" alt="Data Structures">
-
+    <img src="Data structures.jpeg" alt="Data Structures">
   </div>
 
   <!-- 7. MATH TOOLS -->
-
   <div class="description">
-
     <h1>7. Math Tools</h1>
-
     <p>My activities and outputs about mathematical tools.</p>
-
   </div>
 
   <div class="photo-frame">
-
-    <img src="activity7.jpeg" alt="Math Tools">
-
+    <img src="Math tools.jpeg" alt="Math Tools">
   </div>
 
   <!-- 8. IF ELSE, ELSE IF, NESTED IF -->
-
   <div class="description">
-
     <h1>8. IF ELSE, ELSE IF, NESTED IF</h1>
-
     <p>My activities and outputs about conditional statements.</p>
-
   </div>
 
   <div class="photo-frame">
-
-    <img src="activity8.jpeg" alt="Conditional Statements">
-
+    <img src="IF ELSE, ELSE IF, NESTED IF.jpeg" alt="Conditional Statements">
   </div>
 
   <!-- 9. SCENARIOS -->
-
   <div class="description">
-
     <h1>9. Scenarios</h1>
-
     <p>My scenario-based activities and programming applications.</p>
-
   </div>
 
   <div class="photo-frame">
-
-    <img src="activity9.jpeg" alt="Scenarios">
-
+    <img src="Scenarios.jpeg" alt="Scenarios">
   </div>
 
   <!-- 10. ADDITIONAL ACTIVITIES -->
-
   <div class="description">
-
     <h1>10. Additional Activities</h1>
-
     <p>More of my activities, outputs, and learning experiences.</p>
-
   </div>
 
   <div class="photo-frame">
-
-    <img src="activity10.jpeg" alt="Additional Activities">
-
+    <img src="Im not sure of the title.jpeg" alt="Additional Activities">
   </div>
 
 </body>
-
 </html>
